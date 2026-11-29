@@ -4,5 +4,8 @@ import { defineConfig } from 'eslint/config';
 
 export default defineConfig([
 	js.configs.recommended,
-	{ files: ['**/*.{js,mjs,cjs}'], languageOptions: { globals: { ...globals.browser, ...globals.node } } },
+	{
+		files: ['**/*.{js,mjs,cjs}'],
+		languageOptions: { globals: { ...globals.browser, ...globals.node, ...globals.jest } },
+	},
 ]);

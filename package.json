@@ -4,7 +4,7 @@
 	"description": "",
 	"main": "index.js",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1",
+		"test": "jest",
 		"prepare": "husky"
 	},
 	"repository": {
@@ -21,9 +21,14 @@
 	"homepage": "https://github.com/chistilinad/aqa-advanced1#readme",
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
+		"@types/jest": "^30.0.0",
 		"eslint": "^10.14.0",
 		"globals": "^17.14.0",
 		"husky": "^9.1.7",
 		"prettier": "^3.9.10"
+	},
+	"dependencies": {
+		"axios": "^1.21.1",
+		"jest": "^30.5.2"
 	}
 }
