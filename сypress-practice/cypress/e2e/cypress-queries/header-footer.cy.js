@@ -49,5 +49,13 @@ socials.forEach((social) => {
     });
 });
 
+it('shows ithillel.ua link in contacts', () => {
+    cy.get('#contactsSection').contains('a', 'ithillel.ua').should('be.visible');
+});
+
+it('shows support email link in contacts', () => {
+    cy.get('#contactsSection').contains('a', 'support@ithillel.ua').should('be.visible');
+});
+
 });   
 
